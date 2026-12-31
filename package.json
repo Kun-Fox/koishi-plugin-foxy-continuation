@@ -1,6 +1,9 @@
 {
   "name": "koishi-plugin-foxy-continuation",
-  "version": "0.1.0",
+  "version": "0.2.0",
+  "scripts": {
+    "test": "node --test test/continuation.cjs"
+  },
   "description": "ChatLuna Character 群聊连续对话，支持白名单、观察模式、语义判断和防刷屏限制",
   "main": "lib/index.js",
   "files": [
